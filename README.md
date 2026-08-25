@@ -21,7 +21,16 @@ Environment Docker ini dirancang untuk menjalankan berbagai proyek PHP (terutama
 
 ## ⚙️ Petunjuk Penggunaan
 
-### 0. Persiapan Awal
+### 0. Setelah Clone (Penting)
+
+Karena repositori ini bertindak sebagai wadah (wrapper) environment, **sangat disarankan** untuk menghapus folder `.git` bawaannya setelah Anda melakukan *clone*. Tujuannya agar konfigurasi Git dari *starter environment* ini tidak bentrok dengan *repository* proyek-proyek Anda yang akan diletakkan di dalam folder `app/`.
+
+Jalankan perintah berikut di dalam folder ini:
+```bash
+rm -rf .git
+```
+
+### 1. Persiapan Awal
 
 Sebelum menjalankan server untuk pertama kalinya, pastikan Anda membuat folder-folder berikut jika belum ada:
 
