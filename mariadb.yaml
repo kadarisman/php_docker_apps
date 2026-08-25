@@ -1,0 +1,17 @@
+version: "3.8"
+
+services:
+  mariadb:
+    image: mariadb:10.3
+    container_name: mariadb
+    environment:
+      MYSQL_ROOT_PASSWORD: Supp0rt
+      MYSQL_USER: support
+      MYSQL_PASSWORD: Supp0rt
+    volumes:
+      - ./db:/var/lib/mysql
+      - ./my.cnf:/etc/mysql/my.cnf
+    ports:
+      - "3306:3306"
+
+
