@@ -62,9 +62,9 @@ services:
     container_name: mariadb
     restart: always
     environment:
-      MARIADB_ROOT_PASSWORD: Supp0rt
-      MARIADB_USER: support
-      MARIADB_PASSWORD: Supp0rt
+      MARIADB_ROOT_PASSWORD: root
+      MARIADB_USER: root
+      MARIADB_PASSWORD: root
     volumes:
       - ./db:/var/lib/mysql
       - ./my.cnf:/etc/mysql/my.cnf
@@ -80,8 +80,8 @@ services:
     restart: always
     environment:
       POSTGRES_USER: postgres
-      POSTGRES_PASSWORD: Supp0rt
-      POSTGRES_DB: db_soya
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: db_test
     ports:
       - "5432:5432"
     volumes:
