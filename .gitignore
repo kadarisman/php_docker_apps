@@ -4,6 +4,10 @@
 /pgdata/*
 !/pgdata/.gitkeep
 
+# Applications
+/app/*
+!/app/.gitkeep
+
 # OS generated files
 .DS_Store
 .DS_Store?

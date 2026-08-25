@@ -30,16 +30,6 @@ Jalankan perintah berikut di dalam folder ini:
 rm -rf .git
 ```
 
-### 1. Persiapan Awal
-
-Sebelum menjalankan server untuk pertama kalinya, pastikan Anda membuat folder-folder berikut jika belum ada:
-
-```bash
-mkdir db pgdata
-```
-
-*(Note: Folder `app/` untuk kode Anda, `db/` untuk MariaDB, dan `pgdata/` untuk PostgreSQL)*
-
 ### 1. Menjalankan Server
 
 Pertama kali atau jika ada perubahan pada file konfigurasi (seperti Dockerfile atau php.ini), jalankan perintah berikut untuk mem-build dan menjalankan container di *background*:
