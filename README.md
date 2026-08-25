@@ -64,16 +64,16 @@ Anda bisa mengkoneksikan aplikasi Anda atau aplikasi Client (seperti DBeaver/Hei
 **MariaDB (MySQL)**
 - Host: `mariadb` (jika koneksi dari dalam PHP) atau `127.0.0.1` (jika dari host Anda/DBeaver)
 - Port: `3306`
-- User: `support`
-- Password: `Supp0rt`
-- Root Password: `Supp0rt`
+- User: `root`
+- Password: `root`
+- Root Password: `root`
 
 **PostgreSQL**
 - Host: `postgres` (jika koneksi dari dalam PHP) atau `127.0.0.1` (jika dari host Anda/DBeaver)
 - Port: `5432`
 - User: `postgres`
-- Password: `Supp0rt`
-- Database Default: `db_soya`
+- Password: `postgres`
+- Database Default: `db_test`
 
 ### 4. Menggunakan Composer
 
